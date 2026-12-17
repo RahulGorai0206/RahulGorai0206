@@ -90,7 +90,7 @@ special_trait: Technically qualified to design both a multi-region Kubernetes cl
 ## 🔗 Ping Me *(HTTP 200 Eventually)*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rahulgorai.com-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://rahulgorai.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rahulgorai0206)
 [![Email](https://img.shields.io/badge/Email-rahulgorai0206%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahulgorai0206@gmail.com)
 
 [![Telegram ID](https://img.shields.io/badge/Telegram-ID-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.me/RahulGorai)
